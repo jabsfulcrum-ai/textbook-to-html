@@ -1,0 +1,4 @@
+interface:
+  display_name: "教材章节交互课件"
+  short_description: "从教材按内容分幕，制作带三维实验、可逆推导和讲稿的交互课件"
+  default_prompt: "用 $textbook-to-html 按教材顺序制作下一节，按理解难度分幕，沿用已验收基线，保留叙事和交互，完成 Gemini 中文审校、独立科学与教学复核及 Chrome 实测。"

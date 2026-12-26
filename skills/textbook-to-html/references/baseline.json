@@ -1,0 +1,18 @@
+{
+  "series": "YALE666 V2",
+  "accepted": "2026-12-26",
+  "version": "9e0a4a321c35389e",
+  "previous": "14ddba22f6a0814c",
+  "packageSha256": "9e0a4a321c35389eb670241ebe6e7d62e0beee02d16d9da09c1f2ebaafea1cb3",
+  "indexSha256": "6fa6d217485d544d1dc0471cd93754acddb97fcc904cebc9827a17680f229bd7",
+  "manifestSha256": "03726b3934f8f282497902654c6f5c23fe5736febee832d56592a68b4ef65157",
+  "topics": 117,
+  "scenes": 2307,
+  "volumes": [{"topics": 56, "scenes": 1097}, {"topics": 61, "scenes": 1210}],
+  "staticFiles": 629,
+  "glb": 120,
+  "blend": 122,
+  "previews": 117,
+  "changedFields": 203,
+  "checkedDisplays": 406
+}

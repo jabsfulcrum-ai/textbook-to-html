@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>@TITLE@</title>
+<style>@CSS@
+</style>
+</head>
+<body>
+<header>
+  <button id="grid" aria-label="总览 G"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg></button>
+  <strong id="book"></strong><span class="rule"></span>
+  <button id="notes">笔记</button><button id="qa">问答</button><button id="theme">深色</button>
+  <button id="full" class="wide">全屏</button>
+</header>
+<main id="stage" tabindex="-1"></main>
+<footer><div id="track"></div><button id="prev" aria-label="上一幕">←</button><button id="count" aria-label="打开总览"></button>
+  <span id="part"></span><button id="back" hidden>回题目</button><button id="undo">复原</button><button id="next">下一幕 →</button></footer>
+<dialog id="panel" aria-labelledby="pt"><div class="bar"><h2 id="pt"></h2><button id="close" aria-label="关闭">×</button></div><div id="info"></div></dialog>
+<dialog id="wheel" aria-label="长按快捷菜单">
+  <div class="disc">
+    <button data-go="grid"><b>⊞</b>总览</button><button data-go="qa"><b>?</b>问答</button>
+    <button data-go="theme"><b>◐</b><span id="mode"></span></button><button data-go="notes"><b>▤</b>笔记</button>
+    <button id="hub" aria-label="关闭圆盘"></button>
+  </div>
+</dialog>
+<script id="data" type="application/json">@DATA@</script>
+<script>@JS@</script>
+</body></html>
